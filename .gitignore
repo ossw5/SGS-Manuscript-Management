@@ -3,3 +3,10 @@
 .vscode/
 .idea/
 target/
+
+__pycache__/
+*.pyc
+database.db
+venv/
+*.log
+*.sqlite
